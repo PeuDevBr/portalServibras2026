@@ -24,7 +24,7 @@ export function HomeLayout() {
               </div>
             </div>
 
-            <div className="text-5xl font-semibold antialiased">Servibras</div>
+            <div className="text-5xl font-semibold antialiased">peu3Dlab</div>
           </div>
 
           <div className="flex justify-center gap-4">
